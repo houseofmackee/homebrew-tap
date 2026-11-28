@@ -1,6 +1,6 @@
 cask "forkz" do
-  version "0.31.0"
-  sha256 "be3d2446869e0bca308002b86d9f67fff81b460806a91975541f1eb20d91a73c"
+  version "0.31.1"
+  sha256 "e34ed18e4cd4ae604153e1136f7ed7c525a404f9907e0da5bebf08a9b8bc8d9f"
 
   url "https://github.com/houseofmackee/forkz/releases/download/v#{version}/forkz-#{version}-arm64.dmg"
   name "forkz"
