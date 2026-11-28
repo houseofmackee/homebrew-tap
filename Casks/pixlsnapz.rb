@@ -1,6 +1,6 @@
 cask "pixlsnapz" do
-  version "0.4.0"
-  sha256 "2770155e05af5ff558b2596c31cc6d7f8cfab603e7c0aed3c0e9141c8d0b05d3"
+  version "0.5.0"
+  sha256 "4cfea32d9a65a37cfb15e9c1020323398a00cccdc3a09f629f0893ae8089680a"
 
   url "https://github.com/houseofmackee/pixlsnapz/releases/download/v#{version}/PixlSnapz-#{version}-arm64.dmg"
   name "PixlSnapz"
